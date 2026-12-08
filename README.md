@@ -1,125 +1,318 @@
 # DevPortfólio — João Victor Amorim
 
-Landing page de portfólio pessoal desenvolvida para apresentar trajetória profissional, habilidades técnicas, projetos acadêmicos/pessoais e canais de contato direto.
+Portfólio profissional desenvolvido com HTML, CSS e JavaScript puro, criado para apresentar minha trajetória acadêmica, competências técnicas, projetos acadêmicos e pessoais, formação complementar e canais de contato.
 
-Construída como atividade prática extra do curso de **Introdução à Programação Front-End e Back-End (SCTec)**, consolidando fundamentos de HTML5, CSS3 e JavaScript puro em uma interface responsiva com tema escuro.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ---
 
 ## 🎯 Objetivo
 
-Criar uma página web estática, funcional e organizada para:
+Apresentar meu perfil como desenvolvedor Full Stack em formação, com foco no ecossistema JavaScript e TypeScript, utilizando React.js no Front-end e Node.js no Back-end.
 
-- Apresentar perfil profissional e trajetória de aprendizado desde 2024
-- Exibir projetos desenvolvidos com tecnologias utilizadas e links diretos para os repositórios
-- Organizar habilidades técnicas por categoria
-- Facilitar o contato por e-mail, WhatsApp e redes sociais
+O projeto também tem como objetivo demonstrar conhecimentos em desenvolvimento web, responsividade, organização de código, acessibilidade e manipulação do DOM.
 
 ---
 
-## ✨ Funcionalidades e Seções
+## ✨ Funcionalidades
 
-- **Barra de navegação responsiva (`navbar`)**: links para as seções da página e menu hambúrguer (`#hamburguer`) com animação e efeito *backdrop blur* em telas menores (`<= 768px`)
-- **Hero / Apresentação**: destaque de nome, badge animada de disponibilidade e resumo de atuação
-- **Sobre Mim (`#sobre`)**: texto de apresentação profissional e indicadores de destaque (`3+` projetos desenvolvidos, início em `2024`, atuação `Full Stack`)
-- **Meus Projetos (`#projetos`)**: grade responsiva de cards com imagem, descrição, stack utilizada e link para o GitHub
-- **Habilidades Técnicas (`.skills`)**: categorias com tags e ícones da biblioteca Devicon
-- **Contato (`#contato`)**:
-  - **E-mail**: abre o cliente de e-mail (`mailto:`) com assunto e corpo pré-preenchidos via JavaScript
-  - **WhatsApp**: redireciona para o WhatsApp (`wa.me`) em nova aba com mensagem automática via JavaScript
-  - **Localização**: Florianópolis - SC
-  - **Redes Sociais**: links para GitHub, Instagram e LinkedIn
-
----
-
-## 💼 Projetos Apresentados
-
-| Projeto | Descrição | Tecnologias | Repositório |
-| :--- | :--- | :--- | :--- |
-| **Sistema Petshop (em desenvolvimento)** | Aplicação full stack para gerenciamento de petshop (clientes, serviços e atendimentos) | React, TypeScript, Node.js, Express, MongoDB, EJS | [GitHub](https://github.com/ViktorAmorim/project-pet-2.0) |
-| **Integração Web com Banco de Dados** | Projeto acadêmico focado em integração web/backend e operações CRUD | Angular, TypeScript, Bootstrap, Node.js, Express, MongoDB | [GitHub](https://github.com/ViktorAmorim/DGT2815-Integracao-de-Paginas-Web-com-Banco-de-Dados) |
-| **Desenvolvimento Back-End com Java** | Projeto acadêmico voltado à lógica de programação e organização de código em Java | Java, POO | [GitHub](https://github.com/ViktorAmorim/DGT2811-Programacao-Back-end-Com-Java) |
-| **Back-End Corporativo com Java e Cloud** | Projeto acadêmico explorando aplicações corporativas escaláveis e nuvem | Java, Java EE (EJB, WAR), JSP, Aplicações Web | [GitHub](https://github.com/ViktorAmorim/DGT2811-Desenvolvimento-Back-End-Corporativo-com-Java-E-Cloud) |
+- Interface responsiva com tema escuro e destaques em verde.
+- Menu de navegação adaptado para dispositivos móveis.
+- Apresentação profissional e trajetória acadêmica.
+- Cards de projetos com imagens ilustrativas, tecnologias e links para os repositórios.
+- Animações e efeitos de interação nos cards.
+- Habilidades técnicas organizadas por categoria.
+- Seção de formação acadêmica e certificações.
+- Seção dedicada aos estudos atuais.
+- Contato direto por e-mail e WhatsApp.
+- Links para GitHub e LinkedIn.
+- Atualização automática do ano no rodapé.
+- Navegação por teclado e atributos de acessibilidade.
+- Suporte à preferência por movimento reduzido.
+- Carregamento de imagens com Lazy Loading.
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 💼 Projetos em destaque
 
-### Projeto do Portfólio
-- **HTML5**: estrutura semântica das seções da página
-- **CSS3**: estilização com tema escuro, Flexbox, CSS Grid, animações (`@keyframes pulse`) e media queries para responsividade
-- **JavaScript (Vanilla)**: manipulação do DOM e eventos para o menu mobile e links dinâmicos de contato (e-mail e WhatsApp)
-- **Recursos externos via CDN**:
-  - [Google Fonts (`Inter`)](https://fonts.google.com/specimen/Inter)
-  - [Devicon](https://devicon.dev/) (ícones das tecnologias na seção de habilidades)
+### MedClinic API
 
-### Stack Exibida na Seção de Habilidades
-- **Linguagens**: JavaScript, TypeScript, Java
-- **Front-end**: HTML, CSS, React, Angular
-- **Back-end**: Node.js (Express)
-- **Banco de Dados**: MySQL, MongoDB (Mongoose)
-- **Ferramentas**: Git, GitHub, Sequelize
+![MedClinic API](./assets/images/medclinic.png)
+
+API REST para gerenciamento de clínicas médicas, com autenticação JWT, autorização RBAC, gerenciamento de pacientes e médicos, agendamento de consultas e arquitetura em camadas.
+
+**Tecnologias:** Node.js, TypeScript, Express, PostgreSQL, TypeORM, JWT, Swagger e Jest.
+
+🔗 [Acessar repositório](https://github.com/ViktorAmorim/MedClinic-API)
+
+### Bookstore Manager CLI
+
+![Bookstore Manager CLI](./assets/images/bookstore.png)
+
+Sistema de gerenciamento de livraria via terminal, com cadastro de livros, autores e clientes, controle de estoque, empréstimos, devoluções e geração de relatórios.
+
+**Tecnologias:** Node.js, TypeScript, PostgreSQL e SQL.
+
+🔗 [Acessar repositório](https://github.com/ViktorAmorim/Bookstore-Manager-CLI)
+
+### Todo List Full Stack
+
+![Todo List Full Stack](./assets/images/todo-fullstack.png)
+
+Aplicação de gerenciamento de tarefas que integra uma interface web a uma API REST, permitindo operações CRUD e persistência de dados em MySQL.
+
+**Tecnologias:** HTML, CSS, JavaScript, Node.js, Express e MySQL.
+
+🔗 [Acessar repositório](https://github.com/ViktorAmorim/todo-list-full-stack)
+
+### To-Do List — React e TypeScript
+
+![To-Do List React](./assets/images/todo-react.png)
+
+Aplicação de gerenciamento de tarefas desenvolvida com React.js e TypeScript, aplicando componentização, gerenciamento de estado, propriedades e tipagem estática.
+
+**Tecnologias:** React.js, TypeScript, CSS Modules e Vite.
+
+🔗 [Acessar repositório](https://github.com/ViktorAmorim/TO-DO-List-typescript-React)
+
+> As imagens dos projetos foram geradas com auxílio de inteligência artificial para fins exclusivamente ilustrativos. Elas não representam capturas de tela das aplicações desenvolvidas.
 
 ---
 
-## 📁 Estrutura do Projeto
+## 🛠️ Tecnologias utilizadas
+
+### Desenvolvimento do portfólio
+
+| Tecnologia            | Finalidade                                 |
+| --------------------- | ------------------------------------------ |
+| HTML5                 | Estruturação semântica da página           |
+| CSS3                  | Estilização e identidade visual            |
+| JavaScript            | Manipulação do DOM e interatividade        |
+| CSS Grid              | Organização dos cards e seções             |
+| Flexbox               | Alinhamento e distribuição dos elementos   |
+| Media Queries         | Adaptação para diferentes tamanhos de tela |
+| CSS Custom Properties | Centralização das variáveis de estilização |
+
+### Recursos externos
+
+- [Google Fonts](https://fonts.google.com/) — Fonte Inter.
+- [Devicon](https://devicon.dev/) — Ícones das tecnologias.
+- [Shields.io](https://shields.io/) — Badges da documentação.
+
+---
+
+## 🧑‍💻 Habilidades apresentadas
+
+### Linguagens
+
+- JavaScript
+- TypeScript
+
+### Front-end
+
+- HTML
+- CSS
+- React.js
+
+### Back-end
+
+- Node.js
+- Express
+- TypeORM
+- JWT
+- REST API
+
+### Bancos de dados
+
+- PostgreSQL
+- MySQL
+- MongoDB
+
+### Ferramentas
+
+- Git
+- GitHub
+- NPM
+- Swagger
+- Jest
+- Thunder Client
+- Trello
+
+### Conhecimentos complementares
+
+- Programação Orientada a Objetos (POO)
+- Arquitetura em camadas
+- Controle de acesso baseado em papéis (RBAC)
+- Gitflow
+- Scrum
+- Kanban
+- Extreme Programming (XP)
+
+---
+
+## 🎓 Formação e certificações
+
+### Estácio
+
+**Tecnólogo em Desenvolvimento Full Stack**
+
+- Início: 2024.
+- Status: Em andamento.
+
+### SENAI/SC — Carreira Tech (SCTEC)
+
+**Trilha de Desenvolvimento de Software — 300 horas**
+
+| Módulo                                 | Carga horária | Status                             |
+| -------------------------------------- | ------------- | ---------------------------------- |
+| Desenvolvedor JavaScript para Back-End | 150h          | Concluído e certificado            |
+| Desenvolvimento Back-End com Node.js   | 150h          | Concluído — aguardando certificado |
+
+### Universidade Federal de Santa Catarina (UFSC)
+
+- Introdução à Engenharia de Software.
+- Status: Concluído.
+
+### Rocketseat
+
+**Trilha Discover**
+
+- Conectar.
+- Fundamentar.
+- Especializar.
+
+Status: Concluído.
+
+---
+
+## 📖 Estudos atuais
+
+Atualmente, também estudo fundamentos de Inteligência Artificial, buscando compreender seus conceitos e possibilidades de integração ao desenvolvimento de software.
+
+Principais assuntos em estudo:
+
+- Fundamentos de Inteligência Artificial.
+- Machine Learning.
+- Redes Neurais.
+- Large Language Models (LLMs).
+- Execução local de modelos com Ollama.
+- Possibilidades de integração de IA com aplicações Node.js e TypeScript.
+
+Esses conhecimentos estão em desenvolvimento e fazem parte da minha trajetória de aprendizado contínuo.
+
+---
+
+## 📱 Responsividade e acessibilidade
+
+O portfólio foi estruturado para se adaptar a diferentes dispositivos, utilizando CSS Grid, Flexbox e Media Queries.
+
+Entre os recursos implementados estão:
+
+- Layout adaptável para desktops, tablets e smartphones.
+- Menu hambúrguer em dispositivos móveis.
+- Fechamento do menu ao selecionar uma seção.
+- Fechamento do menu ao clicar fora ou pressionar a tecla ESC.
+- Atributos ARIA para auxiliar tecnologias assistivas.
+- Indicadores visuais de foco na navegação por teclado.
+- Textos alternativos nas imagens.
+- Suporte à preferência por movimento reduzido.
+- Estrutura semântica com HTML5.
+
+---
+
+## 📁 Estrutura do projeto
 
 ```text
 Portfolio/
 ├── assets/
-│   ├── backCorpoJava.jpg
-│   ├── backJava.jpg
-│   ├── Domus.jpg
-│   └── webBanco.jpg
+│   └── images/
+│       ├── medclinic.png
+│       ├── bookstore.png
+│       ├── todo-fullstack.png
+│       └── todo-react.png
 ├── index.html
 ├── styles.css
 ├── script.js
 └── README.md
 ```
 
-- `index.html`: estrutura principal da página e conteúdo das seções
-- `styles.css`: layout, paleta escura com destaques em verde esmeralda (`#34d399` / `#00ff88`), animações e regras responsivas
-- `script.js`: alternância do menu hambúrguer e construção das URLs de contato (e-mail e WhatsApp)
-- `assets/`: imagens de capa dos cards de projetos
+| Arquivo ou diretório | Descrição                                           |
+| -------------------- | --------------------------------------------------- |
+| `assets/images/`     | Imagens ilustrativas dos projetos                   |
+| `index.html`         | Estrutura semântica e conteúdo da página            |
+| `styles.css`         | Estilização, responsividade e animações             |
+| `script.js`          | Interatividade, navegação mobile e links de contato |
+| `README.md`          | Documentação do projeto                             |
 
 ---
 
-## ▶️ Como Executar o Projeto
+## ▶️ Como executar o projeto
 
-Não é necessário instalar dependências nem configurar servidor local (apenas conexão com a internet para carregar as fontes do Google Fonts e ícones do Devicon via CDN).
+### Pré-requisitos
 
-### Opção 1 — Clonando com Git
+- Navegador web.
+- Git (opcional).
+- Visual Studio Code (opcional).
+
+Não é necessário instalar dependências ou configurar um servidor Back-end.
+
+### 1. Clone o repositório
 
 ```bash
 git clone https://github.com/ViktorAmorim/Portfolio.git
+```
+
+### 2. Acesse o diretório
+
+```bash
 cd Portfolio
 ```
 
-Depois, abra o arquivo `index.html` diretamente no navegador de sua preferência (ou utilize uma extensão como o **Live Server** no VS Code).
+### 3. Execute o projeto
 
-### Opção 2 — Download via ZIP
+Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão Live Server no Visual Studio Code.
 
-1. Faça o download do repositório compactado (`.zip`) no GitHub
-2. Extraia os arquivos em uma pasta
-3. Abra o arquivo `index.html` em qualquer navegador web
+A conexão com a internet é utilizada para carregar as fontes e os ícones externos.
 
 ---
 
-## 📚 Contexto Acadêmico
+## 📚 Contexto acadêmico
 
-Desenvolvido como atividade prática extra do curso de **Introdução à Programação Front-End e Back-End (SCTec)**, aplicando na prática:
+O projeto foi iniciado como uma atividade prática extra do programa SCTEC, durante o curso de Introdução à Programação Front-End e Back-End.
 
-- Estruturação semântica de páginas com HTML5
-- Estilização moderna e responsiva com CSS3 (Grid, Flexbox e Media Queries)
-- Manipulação de eventos e DOM com JavaScript
+Inicialmente, seu objetivo era consolidar conhecimentos fundamentais de desenvolvimento web, incluindo:
+
+- Estruturação semântica com HTML5.
+- Estilização com CSS3.
+- Manipulação do DOM com JavaScript.
+- Desenvolvimento de interfaces responsivas.
+
+Posteriormente, o portfólio foi atualizado para representar minha evolução acadêmica e técnica, acompanhando os conhecimentos adquiridos durante a graduação em Desenvolvimento Full Stack e a formação complementar em desenvolvimento Back-end pelo SENAI/SC.
+
+---
+
+## 🚀 Objetivo profissional
+
+Busco minha primeira oportunidade profissional na área de desenvolvimento de software, seja em uma vaga de estágio ou nível júnior, com foco em desenvolvimento Full Stack no ecossistema JavaScript e TypeScript.
+
+Meu objetivo é aplicar os conhecimentos adquiridos, contribuir com projetos reais e continuar evoluindo tecnicamente.
 
 ---
 
 ## 👨‍💻 Autor
 
-**João Victor Amorim** — Estudante de Desenvolvimento Full Stack (Florianópolis - SC)
+**João Victor Amorim**
 
-- **GitHub**: [@ViktorAmorim](https://github.com/ViktorAmorim)
-- **LinkedIn**: [joao-victor-fullstack](https://www.linkedin.com/in/joao-victor-fullstack)
-- **Instagram**: [@sht_viktorr](https://instagram.com/sht_viktorr)
-- **E-mail**: joao.victor.amorim.martins@hotmail.com
+Desenvolvedor Full Stack em formação.
+
+📍 São José — Santa Catarina, Brasil.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ViktorAmorim)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-victor-fullstack/)
+[![E-mail](https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:joao.victor.amorim.martins@hotmail.com)
+
+---
+
+Desenvolvido por João Victor Amorim.
