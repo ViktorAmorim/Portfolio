@@ -37,8 +37,8 @@ O projeto também tem como objetivo demonstrar conhecimentos em desenvolvimento 
 - Habilidades técnicas organizadas por categoria.
 - Seção de formação acadêmica e certificações.
 - Seção dedicada aos estudos atuais.
-- Contato direto por e-mail e WhatsApp.
-- Links para GitHub e LinkedIn.
+- Contato profissional por e-mail e LinkedIn.
+- Link para o perfil do GitHub.
 - Atualização automática do ano no rodapé.
 - Navegação por teclado e atributos de acessibilidade.
 - Suporte à preferência por movimento reduzido.
@@ -322,7 +322,7 @@ Desenvolvedor Full Stack em formação.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ViktorAmorim)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-victor-fullstack/)
-[![E-mail](https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:joao.victor.amorim.martins@hotmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joao.victor.amorim.dev@gmail.com)
 
 ---
 

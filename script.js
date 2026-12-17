@@ -52,7 +52,7 @@ document.addEventListener("click", function (event) {
 
 const emailLink = document.getElementById("email-link");
 
-const email = "joao.victor.amorim.martins@hotmail.com";
+const email = "joao.victor.amorim.dev@gmail.com";
 
 const subject = "Contato pelo Portfólio";
 
@@ -65,19 +65,6 @@ Aguardo seu retorno.`;
 emailLink.href =
   `mailto:${email}?subject=${encodeURIComponent(subject)}` +
   `&body=${encodeURIComponent(body)}`;
-
-/* ==============================
-   WHATSAPP
-============================== */
-
-const whatsappLink = document.getElementById("whatsapp-link");
-
-const phoneNumber = "5548991682376";
-
-const message =
-  "Olá João, vim pelo seu portfólio e gostaria de conversar sobre uma oportunidade profissional.";
-
-whatsappLink.href = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
 /* ==============================
    ANO AUTOMÁTICO DO RODAPÉ
