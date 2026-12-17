@@ -6,6 +6,10 @@ Portfólio profissional desenvolvido com HTML, CSS e JavaScript puro, criado par
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+## 🌐 Acesse o portfólio
+
+[![Acessar Portfólio](https://img.shields.io/badge/Acessar_Portfólio-34D399?style=for-the-badge&logo=github&logoColor=black)](https://viktoramorim.github.io/Portfolio/)
+
 ---
 
 ## 🎯 Objetivo
@@ -163,27 +167,27 @@ Aplicação de gerenciamento de tarefas desenvolvida com React.js e TypeScript, 
 
 ### SENAI/SC — Carreira Tech (SCTEC)
 
-**Trilha de Desenvolvimento de Software — 300 horas**
+**Desenvolvedor Back-End Node**
 
-| Módulo                                 | Carga horária | Status                             |
-| -------------------------------------- | ------------- | ---------------------------------- |
-| Desenvolvedor JavaScript para Back-End | 150h          | Concluído e certificado            |
-| Desenvolvimento Back-End com Node.js   | 150h          | Concluído — aguardando certificado |
+- Carga horária: 300 horas.
+- Período: abril a novembro de 2026.
+- Avaliação de aprendizagem: 10,00.
+- Status: Concluído e certificado.
 
 ### Universidade Federal de Santa Catarina (UFSC)
 
-- Introdução à Engenharia de Software.
+**Introdução à Engenharia de Software**
+
+- Carga horária: 60 horas.
 - Status: Concluído.
 
 ### Rocketseat
 
 **Trilha Discover**
 
-- Conectar.
-- Fundamentar.
-- Especializar.
-
-Status: Concluído.
+- Fundamentar — 28 horas.
+- Especializar — 11 horas.
+- Status: Concluído.
 
 ---
 
@@ -289,7 +293,7 @@ Inicialmente, seu objetivo era consolidar conhecimentos fundamentais de desenvol
 - Manipulação do DOM com JavaScript.
 - Desenvolvimento de interfaces responsivas.
 
-Posteriormente, o portfólio foi atualizado para representar minha evolução acadêmica e técnica, acompanhando os conhecimentos adquiridos durante a graduação em Desenvolvimento Full Stack e a formação complementar em desenvolvimento Back-end pelo SENAI/SC.
+Posteriormente, o portfólio foi atualizado para representar minha evolução acadêmica e técnica, acompanhando os conhecimentos adquiridos durante a graduação em Desenvolvimento Full Stack e a formação complementar de 300 horas em Desenvolvimento Back-end, concluída pelo SENAI/SC através do programa Carreira Tech (SCTEC).
 
 ---
 

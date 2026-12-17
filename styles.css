@@ -414,6 +414,7 @@ section > h2 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  align-self: center;
   gap: 8px;
   margin-top: auto;
   padding: 10px 16px;
